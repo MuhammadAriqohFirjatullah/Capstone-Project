@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: eggora
+    runtime: docker
+    plan: free
+    rootDir: klasifikasi telur revisi lagi (2)/klasifikasi telur/klasifikasi telur
+    healthCheckPath: /healthz

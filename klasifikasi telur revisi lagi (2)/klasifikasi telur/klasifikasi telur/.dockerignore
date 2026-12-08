@@ -1,0 +1,33 @@
+.venv/
+.venv.broken/
+.git/
+.gitignore
+__pycache__/
+.pytest_cache/
+*.py[cod]
+histori.db
+cert.pem
+key.pem
+uploads/
+static/results/
+measurement/
+measurement_debug/
+*.zip
+models/*.pt
+!models/best.pt
+ada telur/
+banyak telur flash/
+coco_cache/
+dataset_gabungan_persiapan/
+flash_annotations_draft/
+flash_annotations_draft_v2/
+flash_training_candidate/
+foto_hp_latih/
+negative_to_collect/
+pribadi/
+roboflow/
+runs/
+sebutir telur flash/
+tanpa telur/
+uji/
+yolo26n.pt
