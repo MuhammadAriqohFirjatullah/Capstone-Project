@@ -73,6 +73,12 @@ Blueprint Render ada di `render.yaml` pada root repositori. Hubungkan repositori
 
 Layanan gratis dapat tidur setelah tidak aktif, memakai filesystem sementara, dan dibatasi memori. Karena PyTorch/YOLO cukup berat, proses model mungkin kehabisan memori pada paket gratis. Histori SQLite dan gambar hasil juga tidak bertahan setelah restart atau deploy ulang.
 
+## Demo sementara tanpa kartu melalui Codespaces
+
+Branch `render-deploy` menyertakan konfigurasi `.devcontainer` untuk menjalankan aplikasi dan meneruskan port 7860 secara publik. Dari GitHub, pilih branch `render-deploy`, buka **Code > Codespaces > Create codespace**. Setelah build selesai, gunakan URL pada tab **Ports**. URL hanya aktif selama Codespace berjalan; hentikan Codespace setelah demo agar kuota gratis tidak terpakai.
+
+GitHub personal account menyertakan kuota Codespaces gratis bulanan, tetapi ini adalah preview sementara, bukan hosting 24/7. Aplikasi tidak memiliki login, jadi siapa pun yang memiliki URL publik bisa mengirim scan dan mengubah histori sementara.
+
 ## Pengukuran Batch (Opsional)
 
 `measurement.py` memproses foto di `pribadi/multi telur/` dan menyimpan CSV audit di `measurement/`. Folder foto tersebut merupakan data lokal dan tidak disertakan dalam repositori.

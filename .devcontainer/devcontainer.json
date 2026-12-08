@@ -1,0 +1,17 @@
+{
+  "name": "Eggora demo",
+  "build": {
+    "dockerfile": "../klasifikasi telur revisi lagi (2)/klasifikasi telur/klasifikasi telur/Dockerfile",
+    "context": "../klasifikasi telur revisi lagi (2)/klasifikasi telur/klasifikasi telur"
+  },
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/klasifikasi telur revisi lagi (2)/klasifikasi telur/klasifikasi telur",
+  "forwardPorts": [7860],
+  "portsAttributes": {
+    "7860": {
+      "label": "Eggora demo",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
+    }
+  },
+  "postStartCommand": "bash -lc 'nohup gunicorn --bind 0.0.0.0:7860 --workers 1 --threads 2 --timeout 120 app_flask:app >/tmp/eggora.log 2>&1 &'"
+}
